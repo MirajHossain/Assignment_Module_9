@@ -45,14 +45,6 @@ sudo apt update
 sudo apt upgrade -y
 ```
 
-**Screenshot**
-
-```
-screenshots/01-update-system.png
-```
-
----
-
 # Step 2: Install Docker
 
 Install Docker using the following command:
@@ -67,14 +59,6 @@ Verify the installation:
 docker --version
 ```
 
-**Screenshot**
-
-```
-screenshots/02-docker-version.png
-```
-
----
-
 # Step 3: Enable Docker Service
 
 ```bash
@@ -87,14 +71,6 @@ Verify Docker service:
 ```bash
 sudo systemctl status docker
 ```
-
-**Screenshot**
-
-```
-screenshots/03-docker-service.png
-```
-
----
 
 # Step 4: Configure Docker for Non-root User
 
@@ -120,13 +96,6 @@ docker ps
 
 Docker commands can now be executed without using `sudo`.
 
-**Screenshot**
-
-```
-screenshots/04-non-root-user.png
-```
-
----
 
 # Step 5: Run Hello World Container
 
@@ -143,14 +112,6 @@ Hello from Docker!
 This message shows that your installation appears to be working correctly.
 ```
 
-**Screenshot**
-
-```
-screenshots/05-hello-world.png
-```
-
----
-
 # Docker Networking
 
 Display all available Docker networks.
@@ -158,14 +119,6 @@ Display all available Docker networks.
 ```bash
 docker network ls
 ```
-
-**Screenshot**
-
-```
-screenshots/06-network-list.png
-```
-
----
 
 # Bridge Network
 
@@ -189,14 +142,6 @@ docker inspect bridge-container
 
 The container receives an IP address from the bridge network.
 
-**Screenshot**
-
-```
-screenshots/07-bridge-network.png
-```
-
----
-
 # Host Network
 
 ## Description
@@ -219,13 +164,6 @@ docker ps
 
 The container directly uses the host network.
 
-**Screenshot**
-
-```
-screenshots/08-host-network.png
-```
-
----
 
 # None Network
 
@@ -249,13 +187,6 @@ docker exec none-container ip addr
 
 Only the `lo` (loopback) interface is available.
 
-**Screenshot**
-
-```
-screenshots/09-none-network.png
-```
-
----
 
 # Custom Bridge Network
 
@@ -286,14 +217,6 @@ docker network inspect custom-network
 **Observation**
 
 The container is attached to a user-defined bridge network with its own subnet and built-in DNS.
-
-**Screenshot**
-
-```
-screenshots/10-custom-network.png
-```
-
----
 
 # Commands Used
 
@@ -349,19 +272,15 @@ docker network inspect custom-network
 
 ```
 screenshots/
-├── 01-update-system.png
-├── 02-docker-version.png
-├── 03-docker-service.png
-├── 04-non-root-user.png
-├── 05-hello-world.png
-├── 06-network-list.png
-├── 07-bridge-network.png
-├── 08-host-network.png
-├── 09-none-network.png
-└── 10-custom-network.png
-```
+1. <img width="1204" height="1600" alt="Docker Installation" src="https://github.com/user-attachments/assets/e8a54a2a-b0b5-47a8-9d9d-dfc140631527" />
+2. <img width="1204" height="1600" alt="Docker run test" src="https://github.com/user-attachments/assets/73344e4a-ff78-4c21-a893-3dcedf16ac7c" />
+3. <img width="1204" height="1600" alt="Docker service active status" src="https://github.com/user-attachments/assets/188b593f-1773-4dfd-acb3-851c223f4027" />
+4. <img width="1204" height="1600" alt="Network Config" src="https://github.com/user-attachments/assets/2b776472-ba65-497a-99a0-4daedceabc8d" />
+5. <img width="1204" height="1600" alt="Network Host Nginx" src="https://github.com/user-attachments/assets/17b97ff0-96dd-4a62-8625-32a874c28c1d" />
+6. <img width="1204" height="1600" alt="Custom Network Create" src="https://github.com/user-attachments/assets/a7235edf-ad12-49ae-9aa7-0f7f834f1438" />
+7. <img width="1204" height="1600" alt="Network Host Nginx" src="https://github.com/user-attachments/assets/af00d34a-efea-4cde-89a9-aa33b268cd6a" />
+8. <img width="1204" height="1600" alt="None Container" src="https://github.com/user-attachments/assets/7e513f33-0ebb-421c-bff7-8246568b404a" />
 
----
 
 # Repository Structure
 
